@@ -1,0 +1,118 @@
+############################################
+# 系统 / 编辑器 / IDE
+############################################
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+.vscode/
+.idea/
+*.iml
+
+############################################
+# Node / 包管理 / 通用缓存
+############################################
+node_modules/
+.npm/
+.pnpm-store/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+*.log
+*.pid
+
+.eslintcache
+*.tsbuildinfo
+
+# Yarn（如果使用 Yarn Berry）
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+############################################
+# Expo / Metro / React Native（构建与临时产物）
+############################################
+.expo/
+.expo-shared/
+web-build/
+
+.metro-health-check*
+
+# 你仓库里已经出现的 Metro/运行日志与 pid
+metro*.log
+metro*.pid
+runios*.log
+runios*.pid
+
+# React Native 打包产物
+*.jsbundle
+
+############################################
+# iOS / Xcode / CocoaPods
+############################################
+ios/build/
+DerivedData/
+**/DerivedData/
+**/xcuserdata/
+**/*.xcuserstate
+**/*.xccheckout
+**/*.xcscmblueprint
+*.ipa
+*.dSYM
+
+# Xcode 环境变量本地覆盖（不要提交）
+**/.xcode.env.local
+
+# CocoaPods
+**/Pods/
+
+############################################
+# Android / Gradle / NDK
+############################################
+android/.gradle/
+android/build/
+android/app/build/
+.gradle/
+.cxx/
+.kotlin/
+local.properties
+*.hprof
+
+# 签名文件（不要提交）
+*.keystore
+*.jks
+!debug.keystore
+
+############################################
+# 测试覆盖率
+############################################
+coverage/
+
+############################################
+# Ruby / Bundler（用于 iOS 工具链时常见）
+############################################
+.bundle/
+vendor/bundle/
+
+############################################
+# fastlane（建议不把截图/报告提交进仓库）
+############################################
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+############################################
+# 本地环境变量（按需启用；保留示例文件）
+############################################
+.env
+.env.*
+!.env.example

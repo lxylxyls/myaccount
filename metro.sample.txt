@@ -1,0 +1,32 @@
+Analysis of sampling env (pid 25413) every 1 millisecond
+Process:         env [25413]
+Path:            /usr/bin/env
+Load Address:    0x100ff8000
+Identifier:      env
+Version:         ???
+Code Type:       ARM64
+Parent Process:  node [25375]
+Target Type:     live task
+
+Date/Time:       2026-01-07 11:14:05.765 +0800
+Launch Time:     2026-01-07 11:11:45.079 +0800
+OS Version:      macOS 26.0.1 (25A362)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         96K
+Physical footprint (peak):  96K
+Idle exit:                  untracked
+----
+
+Call graph:
+    874 Thread_23105380: Main Thread   DispatchQueue_<multiple>
+      874 _dyld_start  (in dyld) + 0  [0x10124c9c0]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        _dyld_start  (in dyld)        874
+
+Binary images description not available
+

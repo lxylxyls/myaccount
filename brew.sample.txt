@@ -1,0 +1,32 @@
+Analysis of sampling bash (pid 40443) every 1 millisecond
+Process:         bash [40443]
+Path:            /bin/bash
+Load Address:    0x1047f0000
+Identifier:      bash
+Version:         ???
+Code Type:       ARM64
+Parent Process:  zsh [49922]
+Target Type:     live task
+
+Date/Time:       2026-01-07 15:53:19.301 +0800
+Launch Time:     2026-01-07 15:51:52.670 +0800
+OS Version:      macOS 26.0.1 (25A362)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         96K
+Physical footprint (peak):  96K
+Idle exit:                  untracked
+----
+
+Call graph:
+    871 Thread_23726944: Main Thread   DispatchQueue_<multiple>
+      871 _dyld_start  (in dyld) + 0  [0x104a7c9c0]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        _dyld_start  (in dyld)        871
+
+Binary images description not available
+
